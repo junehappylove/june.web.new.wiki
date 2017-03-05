@@ -2,7 +2,7 @@ Welcome to the june_web_new wiki!
 
 非常荣幸能在这个平台分享知识，也鼓励大家完善june.web.new框架的wiki！
 
-## [框架缓存集成][1]
+## [缓存选型][1]、[框架缓存集成][2]
 
 ## 关于[按钮标签](https://gitlab.com/junehappylove/june.web.tag "june.web.tag")使用参考
 
@@ -17,3 +17,4 @@ Welcome to the june_web_new wiki!
 作为开源社区的活跃分子，就是这么任性...
 ----
 [1]:https://github.com/junehappylove/june_web_new/wiki/Spring%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BC%93%E5%AD%98%E7%AE%A1%E7%90%86%E5%8F%8A%E9%85%8D%E7%BD%AEEhcache%E7%BC%93%E5%AD%98
+[2]:https://github.com/junehappylove/june_web_new/wiki/springMVC-mybatis-ehcache%E8%AF%A6%E7%BB%86%E9%85%8D%E7%BD%AE
