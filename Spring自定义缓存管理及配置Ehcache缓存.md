@@ -1,3 +1,5 @@
+# 这里用于收集缓存相关数据的资料
+
 ## Spring自定义缓存管理及配置Ehcache缓存
 
 spring自带缓存、自建缓存管理器等都可解决项目部分性能问题。结合Ehcache后性能更优，使用也比较简单。
@@ -323,6 +325,12 @@ public class UserController {
 测试时，访问index.jsp之后点击各个链接并依次观察控制台输出即可
 缓存有效果的特征是：第二次查询数据时不会访问数据库（即不打印日志）
 
+----
+# 选型说明
+
+上面的均为网络中转载，本项目中目前考虑只使用Spring自带的cache即可，等项目运行过程成出现性能问题后在考虑具体优化方案时，可能考虑使用ehcache进行缓存处理。
+
+---- junehappylove @ 2017.03.06
 
 ----
 [1]:https://www.ibm.com/developerworks/cn/opensource/os-cn-spring-cache/ "了解Spring Cache"
