@@ -12,6 +12,10 @@ Welcome to the june_web_new wiki!
 
 项目参考地址：[june.util](https://gitlab.com/june.framwork/june.util "为什么使用gitlab呀?")
 
+## 关于[common](https://github.com/junehappylove/june.web.common)包使用参考
+
+项目地址：[https://github.com/junehappylove/june.web.common](https://github.com/junehappylove/june.web.common)
+
 ### 为什么使用的是gitlab?
 
 作为开源社区的活跃分子，就是这么任性...
